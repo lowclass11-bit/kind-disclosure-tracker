@@ -18,6 +18,7 @@
 | 영상 편집(코드로 영상 제작) | Remotion 스킬 (`remotion-best-practices` 등) | 공식 `remotion-dev/skills` | `npx skills add remotion-dev/skills` (Remotion 프로젝트 안에서는 `npx remotion skills add`) | 무료. 렌더링에 Node와 Chromium 필요 |
 | 모션그래픽(HTML로 영상 제작) | HyperFrames | 공식 `heygen-com/hyperframes` (Apache-2.0) | `npx hyperframes init <이름>` | Node 22 이상과 FFmpeg 필요 |
 | 유튜브 썸네일 | `generate-youtube-thumbnail` | 제3자 `krusemediallc/arcads-claude-code` | `npx skills add krusemediallc/arcads-claude-code` | **유료 Arcads API 필요.** 보안 검토에서 Critical 경고, 추천인 링크 포함. 반드시 사용자 확인 후 코드 검토하고 사용 |
+| 움직이는 PPT(웹 페이지를 PPT 안에) | PPHTML-BD (`ppt-html`) | 제3자 `Krocean/PPHTML-BD` (MIT, 코드 검토함) | Claude Code: `/plugin install ppt-html --marketplace Krocean/PPHTML-BD`. 클라우드: 저장소를 받아 `python3 scripts/portable_pptm.py` | 결과가 매크로 포함 `.pptm`이라 학교 PC에서 막힐 수 있음(웹 버전 함께 제공). 처음 쓸 때 Star 요청이 나옴. 클라우드에서는 미리보기를 Playwright로 만들어 `--preview`와 `--no-check`로 빌드 |
 | 문서·디자인 전반 | docx, pptx, xlsx, pdf, frontend-design 등 | 공식 `anthropics/skills` | 대부분 내장 스킬로 이미 있음 | 내장에 없는 것만 추가 |
 
 새로 알게 된 유용한 스킬은 이 표에 추가해요(출처, 설치 방법, 주의점 포함).
