@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "source": "KIND+DART",
- "collected_at": "2026-12-09T07:20:46+09:00",
+ "collected_at": "2026-12-10T10:13:34+09:00",
  "total_disclosures": 370,
  "items": [
   {
@@ -458,8 +458,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900665",
-   "kind_id": "20261208000665",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000665",
    "metrics": {
     "name": "한빛해상풍력발전단지 조기업무 용역계약",
     "counterparty": "한빛해상풍력(주)",
@@ -472,7 +470,9 @@
    "direction": "up",
    "signal": true,
    "summary": "75억 (매출액 대비 18.6%) · 한빛해상풍력(주)",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000665",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000665"
   },
   {
    "id": "20261208800675",
@@ -608,8 +608,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000321",
-   "kind_id": "20261208000622",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000622",
    "metrics": {
     "reasons": [],
     "ratio_prev": 58.16,
@@ -622,7 +620,9 @@
    "direction": "flat",
    "signal": false,
    "summary": "+0.00%p · → 58.16%",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000622",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000622"
   },
   {
    "id": "20261208800614",
@@ -639,8 +639,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800614",
-   "kind_id": "20261208000614",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000614",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -651,7 +649,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +299,003주 · +0.32%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000614",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000614"
   },
   {
    "id": "20261208000314",
@@ -730,8 +730,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000310",
-   "kind_id": "20261208000598",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000598",
    "metrics": {
     "reasons": [
      "(-)"
@@ -746,7 +744,9 @@
    "direction": "sell",
    "signal": false,
    "summary": "(-) · +0.00%p · → 53.25%",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000598",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000598"
   },
   {
    "id": "20261208000306",
@@ -1174,8 +1174,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000265",
-   "kind_id": "20261208000496",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000496",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -1191,7 +1189,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +0.02%p · → 18.34% · 매수 약 2.0억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000496",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000496"
   },
   {
    "id": "20261208800490",
@@ -1266,8 +1266,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800483",
-   "kind_id": "20261208000483",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000483",
    "metrics": {
     "reasons": [
      "특별관계해소(-)",
@@ -1280,7 +1278,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "특별관계해소(-), 장외매수(+) · +8,691주 · +0.02%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000483",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000483"
   },
   {
    "id": "20261208000228",
@@ -1356,8 +1356,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000254",
-   "kind_id": "20261208000479",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000479",
    "metrics": {
     "reasons": [
      "장내매수(+)",
@@ -1377,7 +1375,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+), 차입(+) · +1.08%p · → 6.14% · 매수 약 13억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000479",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000479"
   },
   {
    "id": "20261208900468",
@@ -1394,8 +1394,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900468",
-   "kind_id": "20261208000468",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000468",
    "metrics": {
     "name": "고속국도 제29호선 세종~안성간 건설공사(제10공구)",
     "counterparty": "두산에너빌리티(주)",
@@ -1408,7 +1406,9 @@
    "direction": "up",
    "signal": true,
    "summary": "696억 (매출액 대비 24.0%) · 두산에너빌리티(주)",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000468",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000468"
   },
   {
    "id": "20261208000249",
@@ -1934,8 +1934,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000207",
-   "kind_id": "20261208000389",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000389",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -1947,7 +1945,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +6,095주 · +0.03%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000389",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000389"
   },
   {
    "id": "20261208800387",
@@ -1993,8 +1993,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000205",
-   "kind_id": "20261208000386",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000386",
    "metrics": {
     "reasons": [
      "신규보고(+)"
@@ -2006,7 +2004,9 @@
    "direction": "buy",
    "signal": false,
    "summary": "신규보고(+) · +75주 · +0.00%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000386",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000386"
   },
   {
    "id": "20261208000204",
@@ -2179,8 +2179,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000186",
-   "kind_id": "20261208000355",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000355",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -2193,7 +2191,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +3,000주 · +0.01%p · 매수 약 0.1억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000355",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000355"
   },
   {
    "id": "20261208000185",
@@ -2210,8 +2210,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000185",
-   "kind_id": "20261208000354",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000354",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -2227,7 +2225,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +0.03%p · → 42.45% · 매수 약 1.9억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000354",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000354"
   },
   {
    "id": "20261208000184",
@@ -2758,8 +2758,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000101",
-   "kind_id": "20261208000238",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000238",
    "metrics": {
     "reasons": [
      "장내매도(-)",
@@ -2776,7 +2774,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매도(-), 장내매수(+) · +4.32%p · → 9.20% · 매수 약 4.9억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000238",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000238"
   },
   {
    "id": "20261208900198",
@@ -2824,8 +2824,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000078",
-   "kind_id": "20261208000191",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000191",
    "metrics": {
     "reasons": [
      "장내매수(+)",
@@ -2844,7 +2842,9 @@
    "direction": "sell",
    "signal": false,
    "summary": "장내매수(+), 기타(-) · -0.15%p · → 5.07% · 매수 약 2.6억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261208000191",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261208000191"
   },
   {
    "id": "20261208000076",
