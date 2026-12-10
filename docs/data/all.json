@@ -1,5 +1,36 @@
 [
  {
+  "id": "20261210800139",
+  "date": "2026-12-10",
+  "time": "10:24",
+  "market": "KOSPI",
+  "corp": "남광토건",
+  "title": "[기재정정]단일판매ㆍ공급계약체결",
+  "filer": "남광토건",
+  "corp_code": "00107066",
+  "category": "capex",
+  "subtype": "공급계약",
+  "amended": true,
+  "amend_tag": "기재정정",
+  "subsidiary": false,
+  "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800139",
+  "kind_id": "20261210000139",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000139",
+  "metrics": {
+   "name": "송산그린시티 서측지구 1단계 제2공구 조성공사",
+   "counterparty": "한국수자원공사",
+   "start": "2024-03-06",
+   "end": "2030-04-29",
+   "amount": 46624800000.0,
+   "ratio": 10.35,
+   "ratio_base": "매출액"
+  },
+  "direction": "up",
+  "signal": true,
+  "summary": "466억 (매출액 대비 10.3%) · 한국수자원공사",
+  "parsed": true
+ },
+ {
   "id": "20261210900124",
   "date": "2026-12-10",
   "time": "10:03",
@@ -14,8 +45,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900124",
-  "kind_id": "20261210000124",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000124",
   "metrics": {
    "name": "주문형 반도체 설계 개발",
    "counterparty": "주식회사 디노티시아",
@@ -28,7 +57,9 @@
   "direction": "up",
   "signal": true,
   "summary": "218억 (매출액 대비 29.9%) · 주식회사 디노티시아",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261210000124",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000124"
  },
  {
   "id": "20261210900121",
@@ -45,8 +76,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900121",
-  "kind_id": "20261210000121",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000121",
   "metrics": {
    "name": "",
    "purpose": "방산사업 확대에 따른 생산시설 및 인프라 확충과 방산 생산시설 통합을 통한 생산 효율성 제고",
@@ -58,7 +87,9 @@
   "direction": "up",
   "signal": true,
   "summary": "79억 (자산총액 대비 9.6%) · 창원지방법원",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261210000121",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000121"
  },
  {
   "id": "20261210000081",
@@ -75,8 +106,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000081",
-  "kind_id": "20261210000125",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000125",
   "metrics": {
    "reasons": [
     "장외매도(-)",
@@ -93,7 +122,9 @@
   "direction": "buy",
   "signal": true,
   "summary": "장외매도(-), 장외매수(+) · +0.75%p · → 48.92% · 매수 약 115억",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261210000125",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000125"
  },
  {
   "id": "20261210000058",
@@ -200,8 +231,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800069",
-  "kind_id": "20261210000069",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000069",
   "metrics": {
    "name": "전자재료용 소재 공급계약",
    "counterparty": "(주)두산",
@@ -214,7 +243,9 @@
   "direction": "up",
   "signal": true,
   "summary": "96억 (매출액 대비 8.4%) · (주)두산",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261210000069",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000069"
  },
  {
   "id": "20261210000013",
@@ -231,8 +262,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000013",
-  "kind_id": "20261210000059",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000059",
   "metrics": {
    "reasons": [
     "장내매도(-)"
@@ -244,7 +273,9 @@
   "direction": "sell",
   "signal": false,
   "summary": "장내매도(-) · -10,000주 · -0.05%p",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261210000059",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261210000059"
  },
  {
   "id": "20261209000539",
@@ -261,8 +292,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000539",
-  "kind_id": "20261209000783",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000783",
   "metrics": {
    "reasons": [
     "장내매수(+)"
@@ -278,7 +307,9 @@
   "direction": "buy",
   "signal": true,
   "summary": "장내매수(+) · +7.14%p · → 7.14% · 매수 약 8.9억",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261209000783",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261209000783"
  },
  {
   "id": "20261209000536",
