@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "source": "DART",
- "collected_at": "2026-12-12T12:01:59+09:00",
+ "collected_at": "2026-12-12T12:45:44+09:00",
  "total_disclosures": 742,
  "items": [
   {
@@ -556,11 +556,21 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000671",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "장내매수(+)",
+     "장내매도(-)",
+     "기타(+)"
+    ],
+    "buy_amount": 4382250.0,
+    "shares_delta": 0.0,
+    "ratio_delta": 0.0,
+    "relation": "10%이상주주"
+   },
+   "direction": "flat",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "장내매수(+), 장내매도(-) · +0주 · +0.00%p · 매수 약 0.0억",
+   "parsed": true
   },
   {
    "id": "20261211801236",
@@ -577,11 +587,19 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801236",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "name": "용인 반도체 클러스터 일반산업단지 조성사업 (단지)",
+    "counterparty": "에스케이에코플랜트(주)",
+    "start": "2022-10-01",
+    "end": "2027-02-28",
+    "amount": 212297800000.0,
+    "ratio": 66.92,
+    "ratio_base": "매출액"
+   },
+   "direction": "up",
+   "signal": true,
+   "summary": "2,123억 (매출액 대비 66.9%) · 에스케이에코플랜트(주)",
+   "parsed": true
   },
   {
    "id": "20261211000659",
@@ -626,11 +644,19 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801230",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "name": "지상레이저 표적지시기 2차 사업",
+    "counterparty": "방위사업청",
+    "start": "2023-06-23",
+    "end": "2027-06-30",
+    "amount": 86559000000.0,
+    "ratio": 86.5,
+    "ratio_base": "매출액"
+   },
+   "direction": "up",
+   "signal": true,
+   "summary": "866억 (매출액 대비 86.5%) · 방위사업청",
+   "parsed": true
   },
   {
    "id": "20261211000657",
@@ -647,11 +673,18 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000657",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "장외매도(-)"
+    ],
+    "shares_delta": -431437.0,
+    "ratio_delta": -3.0,
+    "relation": "10%이상주주"
+   },
+   "direction": "sell",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "장외매도(-) · -431,437주 · -3.00%p",
+   "parsed": true
   },
   {
    "id": "20261211000655",
@@ -699,11 +732,24 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000654",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "장외매도(-)",
+     "장외매수(+)",
+     "특별관계해소(-)"
+    ],
+    "buy_amount": 4823897097.0,
+    "ratio_prev": 40.86,
+    "ratio_cur": 13.79,
+    "ratio_delta": -27.07,
+    "relation": "주주",
+    "reason_text": "특별관계 해소 및 보유목적 변경",
+    "simple": true
+   },
+   "direction": "sell",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "장외매도(-), 장외매수(+) · -27.07%p · → 13.79% · 매수 약 48억",
+   "parsed": true
   },
   {
    "id": "20261211000653",
@@ -1272,11 +1318,19 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000610",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [],
+    "ratio_prev": 23.5,
+    "ratio_cur": 22.28,
+    "ratio_delta": -1.2199999999999989,
+    "relation": "주요주주",
+    "reason_text": "기 담보설정 해지 및 보유주식 일부의 담보 재설정, 장내 처분에 따른 주식 수 변동",
+    "simple": false
+   },
+   "direction": "sell",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "-1.22%p · → 22.28%",
+   "parsed": true
   },
   {
    "id": "20261211000609",
@@ -1464,11 +1518,26 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000597",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "장내매수(+)",
+     "기타(-)",
+     "장내매도(-)",
+     "기타(+)",
+     "차입(+)"
+    ],
+    "buy_amount": 5373888694.0,
+    "ratio_prev": 5.6,
+    "ratio_cur": 4.42,
+    "ratio_delta": -1.1799999999999997,
+    "relation": "기타",
+    "reason_text": "보유비율 변동",
+    "simple": true
+   },
+   "direction": "sell",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "장내매수(+), 기타(-) · -1.18%p · → 4.42% · 매수 약 54억",
+   "parsed": true
   },
   {
    "id": "20261211000595",
@@ -1943,11 +2012,22 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000553",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "reasons": [
+     "유상신주취득(+)"
+    ],
+    "buy_amount": 198380000.0,
+    "ratio_prev": 30.72,
+    "ratio_cur": 29.38,
+    "ratio_delta": -1.3399999999999999,
+    "relation": "최대주주",
+    "reason_text": "일반공모 유상증자에 따른 보통주 취득 및 발행주식 총수 증가",
+    "simple": false
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "유상신주취득(+) · -1.34%p · → 29.38% · 매수 약 2.0억",
+   "parsed": true
   },
   {
    "id": "20261211000552",
@@ -1964,11 +2044,18 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000552",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "기타(+)"
+    ],
+    "shares_delta": 1849.0,
+    "ratio_delta": 0.02,
+    "relation": "상무"
+   },
+   "direction": "buy",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "기타(+) · +1,849주 · +0.02%p",
+   "parsed": true
   },
   {
    "id": "20261211000548",
@@ -2592,11 +2679,18 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000493",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "reasons": [
+     "무상신주취득(+)"
+    ],
+    "shares_delta": 1120400.0,
+    "ratio_delta": 0.52,
+    "relation": "사장"
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "무상신주취득(+) · +1,120,400주 · +0.52%p",
+   "parsed": true
   },
   {
    "id": "20261211000490",
@@ -2730,11 +2824,18 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800850",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "증여(-)",
+     "수증(+)"
+    ],
+    "shares_delta": 0.0,
+    "ratio_delta": 0.0
+   },
+   "direction": "flat",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "증여(-), 수증(+) · +0주 · +0.00%p",
+   "parsed": true
   },
   {
    "id": "20261211000482",
@@ -2751,11 +2852,19 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000482",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "reasons": [
+     "주식매수선택권(+)"
+    ],
+    "buy_amount": 70940000.0,
+    "shares_delta": 20000.0,
+    "ratio_delta": 0.14,
+    "relation": "부사장"
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "주식매수선택권(+) · +20,000주 · +0.14%p · 매수 약 0.7억",
+   "parsed": true
   },
   {
    "id": "20261211000480",
@@ -2832,11 +2941,22 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000477",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "증여(-)",
+     "수증(+)"
+    ],
+    "ratio_prev": 12.98,
+    "ratio_cur": 12.9,
+    "ratio_delta": -0.08000000000000007,
+    "relation": "최대주주",
+    "reason_text": "- 특별관계자 추가-보고자 및 특별관계자의 보유주식수 변경",
+    "simple": false
+   },
+   "direction": "sell",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "증여(-), 수증(+) · -0.08%p · → 12.90%",
+   "parsed": true
   },
   {
    "id": "20261211000475",
@@ -2937,11 +3057,21 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000472",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "reasons": [
+     "무상신주취득(+)"
+    ],
+    "ratio_prev": 38.45,
+    "ratio_cur": 40.64,
+    "ratio_delta": 2.1899999999999977,
+    "relation": "최대주주",
+    "reason_text": "무상증자로 인한 변동",
+    "simple": false
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "무상신주취득(+) · +2.19%p · → 40.64%",
+   "parsed": true
   },
   {
    "id": "20261211000464",
@@ -3605,11 +3735,17 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800736",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "장내매도(-)"
+    ],
+    "shares_delta": -1720.0,
+    "ratio_delta": -0.02
+   },
+   "direction": "sell",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "장내매도(-) · -1,720주 · -0.02%p",
+   "parsed": true
   },
   {
    "id": "20261211900681",
@@ -3822,11 +3958,19 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000404",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "대여(-)",
+     "기타(+)"
+    ],
+    "shares_delta": 0.0,
+    "ratio_delta": 0.53,
+    "relation": "대표이사"
+   },
+   "direction": "flat",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "대여(-), 기타(+) · +0주 · +0.53%p",
+   "parsed": true
   },
   {
    "id": "20261211000403",
@@ -3872,11 +4016,25 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000400",
-   "metrics": {},
-   "direction": null,
+   "metrics": {
+    "reasons": [
+     "장내매도(-)",
+     "기타(-)",
+     "기타(+)",
+     "장내매수(+)"
+    ],
+    "buy_amount": 659638680.0,
+    "ratio_prev": 6.21,
+    "ratio_cur": 6.14,
+    "ratio_delta": -0.07000000000000028,
+    "relation": "기타",
+    "reason_text": "특별관계자 변동",
+    "simple": true
+   },
+   "direction": "sell",
    "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "summary": "장내매도(-), 기타(-) · -0.07%p · → 6.14% · 매수 약 6.6억",
+   "parsed": true
   },
   {
    "id": "20261211000386",
@@ -3922,11 +4080,17 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800675",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "reasons": [
+     "장내매수(+)"
+    ],
+    "shares_delta": 3000.0,
+    "ratio_delta": 0.02
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "장내매수(+) · +3,000주 · +0.02%p",
+   "parsed": true
   },
   {
    "id": "20261211000385",
@@ -4667,11 +4831,22 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000277",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "reasons": [
+     "장내매수(+)"
+    ],
+    "buy_amount": 200852123.0,
+    "ratio_prev": 26.35,
+    "ratio_cur": 26.65,
+    "ratio_delta": 0.29999999999999716,
+    "relation": "사실상지배주주",
+    "reason_text": "특별관계자 장내매수",
+    "simple": false
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "장내매수(+) · +0.30%p · → 26.65% · 매수 약 2.0억",
+   "parsed": true
   },
   {
    "id": "20261211000276",
@@ -4720,11 +4895,19 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000255",
-   "metrics": {},
-   "direction": null,
-   "signal": false,
-   "summary": "본문 파싱 실패 - 원문 확인",
-   "parsed": false
+   "metrics": {
+    "reasons": [
+     "장내매수(+)"
+    ],
+    "buy_amount": 48910260.0,
+    "shares_delta": 14140.0,
+    "ratio_delta": 0.07,
+    "relation": "10%이상주주"
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "장내매수(+) · +14,140주 · +0.07%p · 매수 약 0.5억",
+   "parsed": true
   },
   {
    "id": "20261211000243",
