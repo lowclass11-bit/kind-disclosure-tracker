@@ -1,11 +1,39 @@
 {
- "updated_at": "2026-12-12T13:08:37+09:00",
- "latest": "2026-12-11",
+ "updated_at": "2026-12-15T17:12:18+09:00",
+ "latest": "2026-12-15",
  "days": [
   {
+   "date": "2026-12-15",
+   "source": "KIND+DART",
+   "collected_at": "2026-12-15T17:02:10+09:00",
+   "total_disclosures": 1087,
+   "counts": {
+    "capex": 30,
+    "stake": 76
+   },
+   "signals": {
+    "capex": 28,
+    "stake": 28
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "source": "KIND+DART",
+   "collected_at": "2026-12-15T17:11:48+09:00",
+   "total_disclosures": 767,
+   "counts": {
+    "capex": 31,
+    "stake": 116
+   },
+   "signals": {
+    "capex": 28,
+    "stake": 56
+   }
+  },
+  {
    "date": "2026-12-11",
-   "source": "DART",
-   "collected_at": "2026-12-12T13:08:37+09:00",
+   "source": "KIND+DART",
+   "collected_at": "2026-12-15T17:12:18+09:00",
    "total_disclosures": 742,
    "counts": {
     "capex": 28,
