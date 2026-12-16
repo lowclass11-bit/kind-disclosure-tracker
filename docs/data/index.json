@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-17T04:56:11+09:00",
+ "updated_at": "2026-12-17T05:02:17+09:00",
  "latest": "2026-12-16",
  "days": [
   {
    "date": "2026-12-16",
    "source": "KIND+DART",
-   "collected_at": "2026-12-17T04:56:11+09:00",
+   "collected_at": "2026-12-17T05:02:17+09:00",
    "total_disclosures": 1352,
    "counts": {
     "capex": 33,
