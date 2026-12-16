@@ -1,9 +1,106 @@
 {
  "date": "2026-12-16",
  "source": "KIND+DART",
- "collected_at": "2026-12-16T13:51:51+09:00",
- "total_disclosures": 498,
+ "collected_at": "2026-12-16T14:00:19+09:00",
+ "total_disclosures": 525,
  "items": [
+  {
+   "id": "20261216000200",
+   "date": "2026-12-16",
+   "time": "13:59",
+   "market": "KOSDAQ",
+   "corp": "잉크테크",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "김정돈",
+   "corp_code": "00261656",
+   "category": "stake",
+   "subtype": "대량보유(5%)",
+   "amended": false,
+   "amend_tag": "",
+   "subsidiary": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000200",
+   "kind_id": "20261216000801",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216000801",
+   "metrics": {
+    "reasons": [
+     "장내매수(+)",
+     "시간외매매(+)"
+    ],
+    "buy_amount": 228325573.0,
+    "ratio_prev": 33.0,
+    "ratio_cur": 33.85,
+    "ratio_delta": 0.8500000000000014,
+    "relation": "임원(등기)",
+    "reason_text": "특별관계자추가, 주식취득",
+    "simple": false
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "장내매수(+), 시간외매매(+) · +0.85%p · → 33.85% · 매수 약 2.3억",
+   "parsed": true
+  },
+  {
+   "id": "20261216000197",
+   "date": "2026-12-16",
+   "time": "13:57",
+   "market": "KOSDAQ",
+   "corp": "한주라이트메탈",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이용진",
+   "corp_code": "00156600",
+   "category": "stake",
+   "subtype": "임원·주요주주",
+   "amended": false,
+   "amend_tag": "",
+   "subsidiary": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000197",
+   "kind_id": "20261216000783",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216000783",
+   "metrics": {
+    "reasons": [
+     "장내매수(+)"
+    ],
+    "buy_amount": 8793910.0,
+    "shares_delta": 7980.0,
+    "ratio_delta": 0.0,
+    "relation": "대표이사"
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "장내매수(+) · +7,980주 · +0.00%p · 매수 약 0.1억",
+   "parsed": true
+  },
+  {
+   "id": "20261216000190",
+   "date": "2026-12-16",
+   "time": "13:51",
+   "market": "KOSDAQ",
+   "corp": "나노실리칸첨단소재",
+   "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "홍동기",
+   "corp_code": "01136001",
+   "category": "stake",
+   "subtype": "임원·주요주주",
+   "amended": true,
+   "amend_tag": "기재정정",
+   "subsidiary": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000190",
+   "kind_id": "20261216000768",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216000768",
+   "metrics": {
+    "reasons": [
+     "장내매수(+)"
+    ],
+    "buy_amount": 25960580.0,
+    "shares_delta": 20620.0,
+    "ratio_delta": 0.13,
+    "relation": "감사"
+   },
+   "direction": "buy",
+   "signal": true,
+   "summary": "장내매수(+) · +20,620주 · +0.13%p · 매수 약 0.3억",
+   "parsed": true
+  },
   {
    "id": "20261216000183",
    "date": "2026-12-16",
@@ -939,8 +1036,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900002",
-   "kind_id": "20261216000002",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216000002",
    "metrics": {
     "name": "Automatic Storage and Retrieval System(AS/RS) Package For Panipat Refinery Capacity Expansion Project of Indian Oil Corporation Limited",
     "counterparty": "Indian Oil Corporation Limited",
@@ -953,7 +1048,9 @@
    "direction": "up",
    "signal": true,
    "summary": "356억 (매출액 대비 20.5%) · Indian Oil Corporation Limited",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261216000002",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261216000002"
   }
  ]
 }
