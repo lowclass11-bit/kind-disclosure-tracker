@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-18T01:35:19+09:00",
+ "updated_at": "2026-12-18T02:11:52+09:00",
  "latest": "2026-12-17",
  "days": [
   {
    "date": "2026-12-17",
    "source": "KIND+DART",
-   "collected_at": "2026-12-18T01:35:19+09:00",
+   "collected_at": "2026-12-18T02:11:52+09:00",
    "total_disclosures": 419,
    "counts": {
     "stake": 126,
