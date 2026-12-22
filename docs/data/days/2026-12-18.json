@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "source": "KIND+DART",
- "collected_at": "2026-12-19T01:44:56+09:00",
+ "collected_at": "2026-12-23T02:32:41+09:00",
  "total_disclosures": 499,
  "items": [
   {
@@ -2742,8 +2742,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000299",
-   "kind_id": "20261218000615",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261218000615",
    "metrics": {
     "reasons": [],
     "ratio_prev": 55.17,
@@ -2756,7 +2754,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "+8.36%p · → 63.53%",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261218000615",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261218000615"
   },
   {
    "id": "20261218800602",
@@ -3937,8 +3937,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000154",
-   "kind_id": "20261218000391",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261218000391",
    "metrics": {
     "reasons": [
      "장외매도(-)"
@@ -3953,7 +3951,9 @@
    "direction": "sell",
    "signal": false,
    "summary": "장외매도(-) · -6.20%p · → 0.00%",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261218000391",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261218000391"
   },
   {
    "id": "20261218000153",
