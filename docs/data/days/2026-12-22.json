@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "source": "KIND+DART",
- "collected_at": "2026-12-23T02:41:09+09:00",
+ "collected_at": "2026-12-23T02:57:09+09:00",
  "total_disclosures": 485,
  "items": [
   {
@@ -2877,8 +2877,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000433",
-   "kind_id": "20261222000512",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000512",
    "metrics": {
     "reasons": [
      "기타(+)",
@@ -2897,7 +2895,9 @@
    "direction": "sell",
    "signal": false,
    "summary": "기타(+), 기타(-) · -4.23%p · → 0.81% · 매수 약 12억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261222000512",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000512"
   },
   {
    "id": "20261222800505",
@@ -4646,8 +4646,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800252",
-   "kind_id": "20261222000252",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000252",
    "metrics": {
     "name": "물품공급계약",
     "counterparty": "주식회사 예스에코",
@@ -4660,7 +4658,9 @@
    "direction": "up",
    "signal": true,
    "summary": "0.0억 (매출액 대비 0.0%) · 주식회사 예스에코",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261222000252",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261222000252"
   },
   {
    "id": "20261222800251",
