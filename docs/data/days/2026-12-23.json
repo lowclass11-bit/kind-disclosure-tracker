@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "source": "KIND+DART",
- "collected_at": "2026-12-24T02:34:32+09:00",
+ "collected_at": "2026-12-25T02:26:33+09:00",
  "total_disclosures": 461,
  "items": [
   {
@@ -3618,8 +3618,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000384",
-   "kind_id": "20261223000400",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000400",
    "metrics": {
     "reasons": [],
     "ratio_prev": 45.3,
@@ -3632,7 +3630,9 @@
    "direction": "flat",
    "signal": false,
    "summary": "+0.00%p · → 45.30%",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261223000400",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000400"
   },
   {
    "id": "20261223800388",
@@ -3993,8 +3993,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800292",
-   "kind_id": "20261223000292",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000292",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -4005,7 +4003,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +1,000주 · +0.00%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261223000292",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000292"
   },
   {
    "id": "20261223800276",
@@ -4726,8 +4726,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900113",
-   "kind_id": "20261223000113",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000113",
    "metrics": {
     "name": "디스플레이MASK 이송용 AGV 및 STK 공급계약",
     "counterparty": "S&S SUZHOU Corp.",
@@ -4740,7 +4738,9 @@
    "direction": "up",
    "signal": true,
    "summary": "30억 (매출액 대비 13.2%) · S&S SUZHOU Corp.",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261223000113",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000113"
   },
   {
    "id": "20261223800114",
@@ -5031,8 +5031,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000047",
-   "kind_id": "20261223000102",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000102",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -5048,7 +5046,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +0.01%p · → 55.76% · 매수 약 0.8억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261223000102",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000102"
   },
   {
    "id": "20261223000043",
