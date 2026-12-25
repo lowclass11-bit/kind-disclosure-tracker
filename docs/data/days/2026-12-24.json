@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
  "source": "KIND+DART",
- "collected_at": "2026-12-25T02:41:35+09:00",
+ "collected_at": "2026-12-26T01:53:39+09:00",
  "total_disclosures": 485,
  "items": [
   {
@@ -4324,8 +4324,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000383",
-   "kind_id": "20261224000483",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000483",
    "metrics": {
     "reasons": [
      "장내매도(-)"
@@ -4337,7 +4335,9 @@
    "direction": "sell",
    "signal": false,
    "summary": "장내매도(-) · -6,000주 · -0.10%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261224000483",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000483"
   },
   {
    "id": "20261224800457",
@@ -4385,8 +4385,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800456",
-   "kind_id": "20261224000456",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000456",
    "metrics": {
     "name": "신재생에너지공급인증서(REC) 매매",
     "counterparty": "(주)에스파워",
@@ -4399,7 +4397,9 @@
    "direction": "up",
    "signal": true,
    "summary": "4,670억 (매출액 대비 24.6%) · (주)에스파워",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261224000456",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000456"
   },
   {
    "id": "20261224000373",
@@ -4416,8 +4416,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000373",
-   "kind_id": "20261224000469",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000469",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -4430,7 +4428,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +5주 · +0.01%p · 매수 약 0.0억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261224000469",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000469"
   },
   {
    "id": "20261224000372",
@@ -4734,8 +4734,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000338",
-   "kind_id": "20261224000414",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000414",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -4751,7 +4749,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +1.01%p · → 49.37% · 매수 약 3.0억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261224000414",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261224000414"
   },
   {
    "id": "20261224800396",
