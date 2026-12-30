@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-31T02:38:19+09:00",
+ "updated_at": "2026-12-31T02:42:50+09:00",
  "latest": "2026-12-30",
  "days": [
   {
    "date": "2026-12-30",
    "source": "KIND+DART",
-   "collected_at": "2026-12-31T02:36:16+09:00",
+   "collected_at": "2026-12-31T02:42:50+09:00",
    "total_disclosures": 830,
    "counts": {
     "capex": 110,
     "stake": 222
    },
    "signals": {
-    "capex": 89,
-    "stake": 63
+    "capex": 108,
+    "stake": 69
    }
   },
   {
