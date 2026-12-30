@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "source": "KIND+DART",
- "collected_at": "2026-12-31T03:02:08+09:00",
+ "collected_at": "2026-12-31T03:24:59+09:00",
  "total_disclosures": 830,
  "items": [
   {
@@ -4112,8 +4112,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000748",
-   "kind_id": "20261230000795",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000795",
    "metrics": {
     "reasons": [
      "증여(-)"
@@ -4125,7 +4123,9 @@
    "direction": "sell",
    "signal": false,
    "summary": "증여(-) · -1,827,184주 · -12.27%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261230000795",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000795"
   },
   {
    "id": "20261230000747",
@@ -4953,8 +4953,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900661",
-   "kind_id": "20261230000661",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000661",
    "metrics": {
     "name": "이차전지 제조장비",
     "counterparty": "LG전자 주식회사",
@@ -4967,7 +4965,9 @@
    "direction": "up",
    "signal": true,
    "summary": "127억 (매출액 대비 14.3%) · LG전자 주식회사",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261230000661",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000661"
   },
   {
    "id": "20261230000705",
@@ -5015,8 +5015,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000704",
-   "kind_id": "20261230000706",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000706",
    "metrics": {
     "reasons": [
      "자사주상여금(+)"
@@ -5028,7 +5026,9 @@
    "direction": "buy",
    "signal": false,
    "summary": "자사주상여금(+) · +3,381주 · +0.01%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261230000706",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000706"
   },
   {
    "id": "20261230000701",
@@ -5550,8 +5550,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900508",
-   "kind_id": "20261230000508",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000508",
    "metrics": {
     "name": "2차전지 전극공정 제조장비",
     "counterparty": "L-H Battery Company Incorporate Co., Ltd.",
@@ -5564,7 +5562,9 @@
    "direction": "up",
    "signal": true,
    "summary": "430억 (매출액 대비 27.0%) · L-H Battery Company Incorporate Co., Ltd.",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261230000508",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000508"
   },
   {
    "id": "20261230000663",
@@ -7941,8 +7941,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000461",
-   "kind_id": "20261230000372",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000372",
    "metrics": {
     "reasons": [
      "임원퇴임(-)"
@@ -7957,7 +7955,9 @@
    "direction": "sell",
    "signal": false,
    "summary": "임원퇴임(-) · +0.00%p · → 64.60%",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261230000372",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000372"
   },
   {
    "id": "20261230800367",
@@ -8387,8 +8387,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000374",
-   "kind_id": "20261230000297",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000297",
    "metrics": {
     "reasons": [
      "장내매수(+)"
@@ -8400,7 +8398,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "장내매수(+) · +2,287주 · +0.01%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261230000297",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000297"
   },
   {
    "id": "20261230000371",
@@ -8417,8 +8417,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000371",
-   "kind_id": "20261230000295",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000295",
    "metrics": {
     "reasons": [],
     "ratio_prev": 66.54,
@@ -8431,7 +8429,9 @@
    "direction": "flat",
    "signal": false,
    "summary": "+0.00%p · → 66.54%",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261230000295",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000295"
   },
   {
    "id": "20261230000369",
@@ -8922,8 +8922,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000334",
-   "kind_id": "20261230000252",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000252",
    "metrics": {
     "reasons": [
      "자사주상여금(+)",
@@ -8943,7 +8941,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "자사주상여금(+), 장내매수(+) · +0.05%p · → 31.46% · 매수 약 0.6억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261230000252",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261230000252"
   },
   {
    "id": "20261230000328",
