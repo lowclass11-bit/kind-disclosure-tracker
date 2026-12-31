@@ -412,8 +412,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000605",
-  "kind_id": "20261231000763",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000763",
   "metrics": {
    "reasons": [
     "기타(+)"
@@ -425,7 +423,9 @@
   "direction": "buy",
   "signal": false,
   "summary": "기타(+) · +85주 · +0.00%p",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000763",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000763"
  },
  {
   "id": "20261231800744",
@@ -473,8 +473,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800749",
-  "kind_id": "20261231000749",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000749",
   "metrics": {
    "name": "의약품 위탁생산계약",
    "counterparty": "Sun Pharma Global FZE",
@@ -487,7 +485,9 @@
   "direction": "up",
   "signal": true,
   "summary": "636억 (매출액 대비 21.6%) · Sun Pharma Global FZE",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000749",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000749"
  },
  {
   "id": "20261231000602",
@@ -565,8 +565,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000596",
-  "kind_id": "20261231000753",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000753",
   "metrics": {
    "reasons": [
     "주식매수선택권행사(-)",
@@ -582,7 +580,9 @@
   "direction": "sell",
   "signal": false,
   "summary": "주식매수선택권행사(-), 임원퇴임(-) · +0.00%p · → 12.02%",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000753",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000753"
  },
  {
   "id": "20261231000595",
@@ -994,8 +994,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800668",
-  "kind_id": "20261231000668",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000668",
   "metrics": {
    "name": "의약품 위탁생산계약",
    "counterparty": "Coherus BioSciences, Inc.",
@@ -1008,7 +1006,9 @@
   "direction": "up",
   "signal": true,
   "summary": "687억 (매출액 대비 12.8%) · Coherus BioSciences, Inc.",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000668",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000668"
  },
  {
   "id": "20261231000569",
@@ -1055,8 +1055,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900686",
-  "kind_id": "20261231000686",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000686",
   "metrics": {
    "name": "의료기자재 공급 계약의 건",
    "counterparty": "국내 의료용기구 기업",
@@ -1069,7 +1067,9 @@
   "direction": "up",
   "signal": true,
   "summary": "126억 (매출액 대비 78.0%) · 국내 의료용기구 기업",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000686",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000686"
  },
  {
   "id": "20261231000567",
@@ -1585,8 +1585,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800687",
-  "kind_id": "20261231000687",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000687",
   "metrics": {
    "reasons": [
     "시간외매매(+)",
@@ -1598,7 +1596,9 @@
   "direction": "flat",
   "signal": false,
   "summary": "시간외매매(+), 시간외매매(-) · +0주 · +0.00%p",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000687",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000687"
  },
  {
   "id": "20261231000540",
@@ -2234,8 +2234,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800590",
-  "kind_id": "20261231000590",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000590",
   "metrics": {
    "kind": "별도공장의 신설",
    "purpose": "생산능력 확대를 통한 경쟁력 강화",
@@ -2248,7 +2246,9 @@
   "direction": "up",
   "signal": true,
   "summary": "1,951억 (자기자본 대비 24.3%)",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000590",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000590"
  },
  {
   "id": "20261231800579",
@@ -2355,8 +2355,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800594",
-  "kind_id": "20261231000594",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000594",
   "metrics": {
    "kind": "신규시설투자",
    "purpose": "지속 성장을 위한 물류 CAPA 확보 및 운영 효율 증대",
@@ -2369,7 +2367,9 @@
   "direction": "up",
   "signal": true,
   "summary": "1,855억 (자기자본 대비 19.3%)",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000594",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000594"
  },
  {
   "id": "20261231800562",
@@ -2601,8 +2601,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800554",
-  "kind_id": "20261231000554",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000554",
   "metrics": {
    "name": "노들섬 하늘예술정원 조성공사 공사계약",
    "counterparty": "조달청 (수요기관 : 서울특별시 도시기반시설본부)",
@@ -2615,7 +2613,9 @@
   "direction": "up",
   "signal": true,
   "summary": "1,569억 (매출액 대비 8.9%) · 조달청 (수요기관 : 서울특별시 도시기반시설본부)",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000554",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000554"
  },
  {
   "id": "20261231900527",
@@ -2909,8 +2909,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900509",
-  "kind_id": "20261231000509",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000509",
   "metrics": {
    "name": "슈퍼 알로이(Super Alloy) 공급 계약",
    "counterparty": "우주항공 금속 유통회사",
@@ -2923,7 +2921,9 @@
   "direction": "up",
   "signal": true,
   "summary": "186억 (매출액 대비 41.1%) · 우주항공 금속 유통회사",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000509",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000509"
  },
  {
   "id": "20261231800520",
@@ -2940,8 +2940,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800520",
-  "kind_id": "20261231000520",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000520",
   "metrics": {
    "reasons": [
     "장내매수(+)"
@@ -2952,7 +2950,9 @@
   "direction": "buy",
   "signal": true,
   "summary": "장내매수(+) · +30,818주 · +0.04%p",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000520",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000520"
  },
  {
   "id": "20261231800508",
@@ -3443,8 +3443,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000378",
-  "kind_id": "20261231000458",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000458",
   "metrics": {
    "reasons": [
     "장내매수(+)"
@@ -3460,7 +3458,9 @@
   "direction": "buy",
   "signal": true,
   "summary": "장내매수(+) · +0.04%p · → 37.16% · 매수 약 47억",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000458",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000458"
  },
  {
   "id": "20261231000370",
@@ -3698,8 +3698,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000338",
-  "kind_id": "20261231000418",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000418",
   "metrics": {
    "reasons": [
     "수증(+)"
@@ -3711,7 +3709,9 @@
   "direction": "buy",
   "signal": false,
   "summary": "수증(+) · +74,284주 · +0.31%p",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000418",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000418"
  },
  {
   "id": "20261231000335",
@@ -4044,8 +4044,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800374",
-  "kind_id": "20261231000374",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000374",
   "metrics": {
    "name": "강진-광주고속7공구 토공 및 구조물공사",
    "counterparty": "디엘이앤씨(주)",
@@ -4058,7 +4056,9 @@
   "direction": "up",
   "signal": true,
   "summary": "526억 (매출액 대비 14.4%) · 디엘이앤씨(주)",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000374",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000374"
  },
  {
   "id": "20261231000308",
@@ -4230,8 +4230,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800316",
-  "kind_id": "20261231000316",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000316",
   "metrics": {
    "name": "고속국도 제29호선 세종~안성간 건설공사(제5공구) 중 토공 및 철근콘크리트공사(1공구)",
    "counterparty": "(주)케이씨씨건설",
@@ -4244,7 +4242,9 @@
   "direction": "up",
   "signal": true,
   "summary": "548억 (매출액 대비 15.0%) · (주)케이씨씨건설",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000316",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000316"
  },
  {
   "id": "20261231800310",
@@ -4539,8 +4539,6 @@
   "amend_tag": "",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000260",
-  "kind_id": "20261231000317",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000317",
   "metrics": {
    "reasons": [],
    "ratio_prev": 12.34,
@@ -4553,7 +4551,9 @@
   "direction": "sell",
   "signal": false,
   "summary": "-12.34%p · → 0.00%",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000317",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000317"
  },
  {
   "id": "20261231900282",
@@ -4663,8 +4663,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900288",
-  "kind_id": "20261231000288",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000288",
   "metrics": {
    "name": "보잉(Boeing) B737 등 날개 부품 가공 납품 건",
    "counterparty": "BAA (Boeing Aerostructures Australia)",
@@ -4677,7 +4675,9 @@
   "direction": "up",
   "signal": true,
   "summary": "43억 (매출액 대비 6.9%) · BAA (Boeing Aerostructures Australia)",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000288",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000288"
  },
  {
   "id": "20261231000257",
@@ -5225,11 +5225,19 @@
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900233",
   "kind_id": "20261231000233",
   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000233",
-  "metrics": {},
-  "direction": null,
-  "signal": false,
-  "summary": "본문 파싱 실패 - 원문 확인",
-  "parsed": false
+  "metrics": {
+   "kind": "신규시설투자",
+   "purpose": "스마트물류센터 신규 건설 중 자동화 설비 구축",
+   "start": "2024-08-01",
+   "end": "2027-04-30",
+   "amount": 17216000000.0,
+   "ratio": 7.82,
+   "ratio_base": "자기자본"
+  },
+  "direction": "up",
+  "signal": true,
+  "summary": "172억 (자기자본 대비 7.8%)",
+  "parsed": true
  },
  {
   "id": "20261231000207",
@@ -5308,11 +5316,18 @@
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000192",
   "kind_id": "20261231000214",
   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000214",
-  "metrics": {},
-  "direction": null,
+  "metrics": {
+   "reasons": [
+    "자사주상여금(+)"
+   ],
+   "shares_delta": 50.0,
+   "ratio_delta": 0.0,
+   "relation": "상무"
+  },
+  "direction": "buy",
   "signal": false,
-  "summary": "본문 파싱 실패 - 원문 확인",
-  "parsed": false
+  "summary": "자사주상여금(+) · +50주 · +0.00%p",
+  "parsed": true
  },
  {
   "id": "20261231000182",
@@ -5948,11 +5963,23 @@
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000110",
   "kind_id": "20261231000127",
   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000127",
-  "metrics": {},
-  "direction": null,
-  "signal": false,
-  "summary": "본문 파싱 실패 - 원문 확인",
-  "parsed": false
+  "metrics": {
+   "reasons": [
+    "신규상장(무상취득)(+)",
+    "신규상장(유상취득)(+)"
+   ],
+   "buy_amount": 1846603056.0,
+   "ratio_prev": 0.0,
+   "ratio_cur": 36.52,
+   "ratio_delta": 36.52,
+   "relation": "최대주주",
+   "reason_text": "코스닥시장 신규상장(2026.12.11)에 따른 신규 보고",
+   "simple": false
+  },
+  "direction": "buy",
+  "signal": true,
+  "summary": "신규상장(무상취득)(+), 신규상장(유상취득)(+) · +36.52%p · → 36.52% · 매수 약 18억",
+  "parsed": true
  },
  {
   "id": "20261231000108",
@@ -6029,8 +6056,6 @@
   "amend_tag": "기재정정",
   "subsidiary": false,
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800102",
-  "kind_id": "20261231000102",
-  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000102",
   "metrics": {
    "name": "부전 마산 복선전철 복구공사(Barrier 설치공사)",
    "counterparty": "에스케이에코플랜트㈜(SK ecoplant Co., Ltd.)",
@@ -6043,7 +6068,9 @@
   "direction": "up",
   "signal": true,
   "summary": "333억 (매출액 대비 12.5%) · 에스케이에코플랜트㈜(SK ecoplant Co., Ltd.)",
-  "parsed": true
+  "parsed": true,
+  "kind_id": "20261231000102",
+  "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000102"
  },
  {
   "id": "20261231000096",
@@ -6308,11 +6335,21 @@
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000080",
   "kind_id": "20261231000091",
   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000091",
-  "metrics": {},
-  "direction": null,
+  "metrics": {
+   "reasons": [
+    "장외매도(-)"
+   ],
+   "ratio_prev": 21.34,
+   "ratio_cur": 0.0,
+   "ratio_delta": -21.34,
+   "relation": "주주",
+   "reason_text": "제2회 사모 전환사채 만기 전 취득에 따른 전액 상환 및 보유주식등의 변동",
+   "simple": true
+  },
+  "direction": "sell",
   "signal": false,
-  "summary": "본문 파싱 실패 - 원문 확인",
-  "parsed": false
+  "summary": "장외매도(-) · -21.34%p · → 0.00%",
+  "parsed": true
  },
  {
   "id": "20261231900085",
@@ -6427,11 +6464,19 @@
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900067",
   "kind_id": "20261231000067",
   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000067",
-  "metrics": {},
-  "direction": null,
-  "signal": false,
-  "summary": "본문 파싱 실패 - 원문 확인",
-  "parsed": false
+  "metrics": {
+   "name": "SEPARATOR FILM LINE 설비(제작, 설치) #2LINE",
+   "counterparty": "에너에버배터리솔루션(주)",
+   "start": "2023-12-14",
+   "end": "2027-11-30",
+   "amount": 20500000000.0,
+   "ratio": 329.7,
+   "ratio_base": "매출액"
+  },
+  "direction": "up",
+  "signal": true,
+  "summary": "205억 (매출액 대비 329.7%) · 에너에버배터리솔루션(주)",
+  "parsed": true
  },
  {
   "id": "20261231900066",
@@ -6450,11 +6495,19 @@
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900066",
   "kind_id": "20261231000066",
   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000066",
-  "metrics": {},
-  "direction": null,
-  "signal": false,
-  "summary": "본문 파싱 실패 - 원문 확인",
-  "parsed": false
+  "metrics": {
+   "name": "의약품 위탁생산계약",
+   "counterparty": "국내 바이오기업",
+   "start": "2025-11-21",
+   "end": "2026-12-31",
+   "amount": 2097400000.0,
+   "ratio": 16.73,
+   "ratio_base": "매출액"
+  },
+  "direction": "up",
+  "signal": true,
+  "summary": "21억 (매출액 대비 16.7%) · 국내 바이오기업",
+  "parsed": true
  },
  {
   "id": "20261231800059",
