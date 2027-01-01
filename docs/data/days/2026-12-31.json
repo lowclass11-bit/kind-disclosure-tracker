@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "source": "KIND+DART",
- "collected_at": "2027-01-01T03:12:10+09:00",
+ "collected_at": "2027-01-02T02:46:35+09:00",
  "total_disclosures": 432,
  "items": [
   {
@@ -5228,8 +5228,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900233",
-   "kind_id": "20261231000233",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000233",
    "metrics": {
     "kind": "신규시설투자",
     "purpose": "스마트물류센터 신규 건설 중 자동화 설비 구축",
@@ -5242,7 +5240,9 @@
    "direction": "up",
    "signal": true,
    "summary": "172억 (자기자본 대비 7.8%)",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261231000233",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000233"
   },
   {
    "id": "20261231000207",
@@ -5319,8 +5319,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000192",
-   "kind_id": "20261231000214",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000214",
    "metrics": {
     "reasons": [
      "자사주상여금(+)"
@@ -5332,7 +5330,9 @@
    "direction": "buy",
    "signal": false,
    "summary": "자사주상여금(+) · +50주 · +0.00%p",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261231000214",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000214"
   },
   {
    "id": "20261231000182",
@@ -5966,8 +5966,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000110",
-   "kind_id": "20261231000127",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000127",
    "metrics": {
     "reasons": [
      "신규상장(무상취득)(+)",
@@ -5984,7 +5982,9 @@
    "direction": "buy",
    "signal": true,
    "summary": "신규상장(무상취득)(+), 신규상장(유상취득)(+) · +36.52%p · → 36.52% · 매수 약 18억",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261231000127",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000127"
   },
   {
    "id": "20261231000108",
@@ -6338,8 +6338,6 @@
    "amend_tag": "",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000080",
-   "kind_id": "20261231000091",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000091",
    "metrics": {
     "reasons": [
      "장외매도(-)"
@@ -6354,7 +6352,9 @@
    "direction": "sell",
    "signal": false,
    "summary": "장외매도(-) · -21.34%p · → 0.00%",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261231000091",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000091"
   },
   {
    "id": "20261231900085",
@@ -6467,8 +6467,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900067",
-   "kind_id": "20261231000067",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000067",
    "metrics": {
     "name": "SEPARATOR FILM LINE 설비(제작, 설치) #2LINE",
     "counterparty": "에너에버배터리솔루션(주)",
@@ -6481,7 +6479,9 @@
    "direction": "up",
    "signal": true,
    "summary": "205억 (매출액 대비 329.7%) · 에너에버배터리솔루션(주)",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261231000067",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000067"
   },
   {
    "id": "20261231900066",
@@ -6498,8 +6498,6 @@
    "amend_tag": "기재정정",
    "subsidiary": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900066",
-   "kind_id": "20261231000066",
-   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000066",
    "metrics": {
     "name": "의약품 위탁생산계약",
     "counterparty": "국내 바이오기업",
@@ -6512,7 +6510,9 @@
    "direction": "up",
    "signal": true,
    "summary": "21억 (매출액 대비 16.7%) · 국내 바이오기업",
-   "parsed": true
+   "parsed": true,
+   "kind_id": "20261231000066",
+   "kind_url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261231000066"
   },
   {
    "id": "20261231800059",
